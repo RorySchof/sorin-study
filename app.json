@@ -1,0 +1,91 @@
+{
+  "name": "Sorin Study",
+  "displayName": "Sorin Study",
+  "expo": {
+    "name": "Sorin Study",
+    "slug": "habittracker",
+    "scheme": "sorin-study",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    
+    "icon": "./assets/images/BookTransparent.png",
+
+    "splash": {
+      "image": "./assets/images/SorinSplash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "jsEngine": "hermes",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "icon": "./assets/images/app-icon-android-legacy.png",
+      "package": "com.sorin.study",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/app-icon-android-adaptive-foreground.png",
+        "backgroundImage": "./assets/images/app-icon-android-adaptive-background.png"
+      },
+      "splash": {
+        "image": "./assets/images/SorinSplash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "ios": {
+      "icon": "./assets/icons/BookIcon.png",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sorin.study",
+      "splash": {
+        "image": "./assets/images/SorinSplash.png",
+        "tabletImage": "./assets/images/SorinSplash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#FFFFFF"
+      },
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/CheckMarkBlue.png",
+      "splash": {
+        "image": "./assets/images/SorinSplash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#191015"
+      },
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-localization",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "newArchEnabled": true,
+            "flipper": false
+          },
+          "android": {
+            "newArchEnabled": true
+          }
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "tsconfigPaths": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "93288258-d030-4cee-a649-5f2f019d6a98"
+      }
+    },
+    "owner": "roryschof"
+  },
+  "ignite": {
+    "version": "9.6.2"
+  }
+}
+
